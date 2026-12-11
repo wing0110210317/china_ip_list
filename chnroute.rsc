@@ -1,4 +1,4 @@
-#Last Modified: Thu Dec 10 16:59:18 UTC 2026
+#Last Modified: Fri Dec 11 18:23:51 UTC 2026
 /ip firewall address-list
 remove [/ip firewall address-list find list=CNIP]
 add list=CNIP address=1.0.1.0/24 
